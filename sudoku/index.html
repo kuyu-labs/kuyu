@@ -1,16 +1,14 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Sudoku Classic</title>
-    <meta name="description" content="Privacy Policy for Sudoku Classic Android App by Kuyu Labs. Information regarding House Promotions, Google Play Services, Firebase Analytics, Crashlytics, and Data Deletion.">
-    <meta name="keywords" content="Sudoku, Privacy Policy, House Promotions, Firebase Analytics, Crashlytics, Google Play Services, Data Deletion, Kuyu Labs, Android">
+    <title>Privacy Policy - Sudoku</title>
+    <meta name="description" content="Privacy Policy for Sudoku Android App by Kuyu Labs. Information regarding House Promotions, Google Play Services, Firebase Analytics, Crashlytics, Data Deletion, and Developer & Trader Information.">
+    <meta name="keywords" content="Sudoku, Privacy Policy, House Promotions, Firebase Analytics, Crashlytics, Google Play Services, Data Deletion, Trader Information, Kuyu Labs, Android">
     <meta name="author" content="Kuyu Labs">
-    <meta property="og:title" content="Privacy Policy - Sudoku Classic">
-    <meta property="og:description" content="Official Privacy Policy for Sudoku Classic. Clear details on data usage, house promotions, Firebase services, and Data Deletion.">
+    <meta property="og:title" content="Privacy Policy - Sudoku">
+    <meta property="og:description" content="Official Privacy Policy for Sudoku. Clear details on data usage, house promotions, Firebase services, Data Deletion, and Developer & Trader Information.">
     <meta property="og:type" content="website">
 
     <!-- Fonts -->
@@ -340,6 +338,62 @@
             color: var(--danger-color);
         }
 
+        /* Developer & Trader Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .info-item {
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 1rem 1.15rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .info-item.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .info-item i {
+            color: var(--accent-light);
+            margin-top: 3px;
+            font-size: 0.95rem;
+            width: 18px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .info-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+            font-weight: 600;
+        }
+
+        .info-value {
+            font-size: 0.92rem;
+            color: var(--text-primary);
+            font-weight: 600;
+            word-break: break-word;
+        }
+
+        .info-value a {
+            color: var(--accent-light);
+            text-decoration: none;
+        }
+
+        .info-value a:hover {
+            text-decoration: underline;
+        }
+
         /* Contact Box */
         .contact-box {
             background: linear-gradient(135deg, var(--surface-color), var(--surface-hover));
@@ -408,6 +462,9 @@
             .section-card {
                 padding: 1.25rem 1.25rem;
             }
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -423,8 +480,8 @@
                     <i class="fa-solid fa-table-cells"></i>
                 </div>
                 <div class="brand-text">
-                    <h1>Sudoku Classic</h1>
-                    <p>Classic Number Puzzles</p>
+                    <h1>Sudoku</h1>
+                    <p>Number Puzzles</p>
                 </div>
             </a>
             <button class="theme-toggle" id="themeToggle" title="Toggle Light/Dark Theme">
@@ -438,9 +495,9 @@
                 <i class="fa-solid fa-shield-halved"></i> Official Privacy Policy
             </div>
             <h2>Privacy Policy</h2>
-            <p>Transparency and data protection for Sudoku Classic. Clear details on House Promotions, Google Play Services, Firebase Analytics, Crashlytics, and Data Deletion.</p>
+            <p>Transparency and data protection for Sudoku. Clear details on House Promotions, Google Play Services, Firebase Analytics, Crashlytics, Data Deletion, and Developer &amp; Trader Information.</p>
             <div class="meta-date">
-                <i class="fa-regular fa-clock"></i> Last updated: September 6, 2026 • Version 1.0.0
+                <i class="fa-regular fa-clock"></i> Last updated: December 26, 2026 • Version 1.1.0
             </div>
         </section>
 
@@ -454,7 +511,7 @@
             <a href="#firebase-analytics" class="summary-card">
                 <i class="fa-solid fa-chart-line"></i>
                 <h4>Firebase Analytics</h4>
-                <p>Anonymous usage telemetry & crash reports strictly at max.</p>
+                <p>Anonymous usage telemetry &amp; crash reports strictly at max.</p>
             </a>
             <a href="#firebase-analytics" class="summary-card">
                 <i class="fa-solid fa-bug"></i>
@@ -474,9 +531,9 @@
                 <div class="section-icon">
                     <i class="fa-solid fa-circle-info"></i>
                 </div>
-                <h3>1. Overview & Data Philosophy</h3>
+                <h3>1. Overview &amp; Data Philosophy</h3>
             </div>
-            <p>Sudoku Classic ("we", "our", "us") operated by Kuyu Labs respects your privacy rights. We do not collect or store personal identifiers such as your real name, email address, phone number, or home address. This policy explains what services we use and how data is processed.</p>
+            <p>Sudoku ("we", "our", "us") operated by Kuyu Labs respects your privacy rights. We do not collect or store personal identifiers such as your real name, email address, phone number, or home address. This policy explains what services we use and how data is processed.</p>
         </div>
 
         <!-- Section 2: House Promotions (No Third Party Ads) -->
@@ -489,7 +546,7 @@
             </div>
             <p>We do not display third-party advertisements or integrate third-party ad brokers (such as Google AdMob or external ad networks).</p>
             <ul class="bullet-list">
-                <li><i class="fa-solid fa-circle-check"></i> <strong>Own Apps Only:</strong> Any promotional banners or cross-promotions shown inside Sudoku Classic are exclusively for our own games developed by Kuyu Labs.</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Own Apps Only:</strong> Any promotional banners or cross-promotions shown inside Sudoku are exclusively for our own games developed by Kuyu Labs.</li>
                 <li><i class="fa-solid fa-circle-check"></i> <strong>Zero Third-Party Ad Tracking:</strong> We do not share your device Advertising ID with third-party ad networks or external advertisers.</li>
             </ul>
         </div>
@@ -500,11 +557,11 @@
                 <div class="section-icon">
                     <i class="fa-brands fa-google-play"></i>
                 </div>
-                <h3>3. Google Play Services & Play Games</h3>
+                <h3>3. Google Play Services &amp; Play Games</h3>
             </div>
             <p>We utilize official Google Play Services APIs for app infrastructure and optional Google Play Games features.</p>
             <ul class="bullet-list">
-                <li><i class="fa-solid fa-circle-check"></i> <strong>Google Play Games:</strong> If you choose to sign in, achievement progress and leaderboard scores are processed by Google under <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--accent-light);">Google's Privacy Policy</a>.</li>
+                <li><i class="fa-solid fa-circle-check"></i> <strong>Google Play Games:</strong> If you choose to sign in, achievement progress and leaderboard scores are processed by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--accent-light);">Google's Privacy Policy</a>.</li>
                 <li><i class="fa-solid fa-circle-check"></i> <strong>Optional Sign-In:</strong> Google Play Games sign-in is completely voluntary and can be disconnected at any time.</li>
             </ul>
         </div>
@@ -515,7 +572,7 @@
                 <div class="section-icon">
                     <i class="fa-solid fa-fire"></i>
                 </div>
-                <h3>4. Firebase Analytics & Crashlytics</h3>
+                <h3>4. Firebase Analytics &amp; Crashlytics</h3>
             </div>
             <p>We use Google Firebase services limited strictly to <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to maintain game stability and improve your experience.</p>
             <ul class="bullet-list">
@@ -547,7 +604,7 @@
                 <div class="section-icon">
                     <i class="fa-solid fa-trash-can"></i>
                 </div>
-                <h3>6. Data Deletion & User Rights</h3>
+                <h3>6. Data Deletion &amp; User Rights</h3>
             </div>
             <p>You have total ownership and control over your data. You may delete or request deletion of your information at any time through the following methods:</p>
             <ul class="bullet-list">
@@ -563,9 +620,57 @@
                 <div class="section-icon">
                     <i class="fa-solid fa-child-reaching"></i>
                 </div>
-                <h3>7. Children's Privacy (COPPA & GDPR)</h3>
+                <h3>7. Children's Privacy (COPPA &amp; GDPR)</h3>
             </div>
-            <p>Sudoku Classic is a family-friendly logic puzzle game. We do not knowingly collect personal identifiable data from children under the age of 13 (or under 16 in the EU). Our app includes no public chat rooms or social profiling.</p>
+            <p>Sudoku is a family-friendly logic puzzle game. We do not knowingly collect personal identifiable data from children under the age of 13 (or under 16 in the EU). Our app includes no public chat rooms or social profiling.</p>
+        </div>
+
+        <!-- Section 8: Developer & Trader Information -->
+        <div class="section-card" id="trader-info">
+            <div class="section-header">
+                <div class="section-icon">
+                    <i class="fa-solid fa-building-shield"></i>
+                </div>
+                <h3>8. Developer &amp; Trader Information</h3>
+            </div>
+            <p>In accordance with our Google Play Developer Account trader status declaration, Sudoku is published and operated by the following trader. If you have any questions regarding this Privacy Policy, your data, or developer inquiries, please contact us using the details below:</p>
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fa-solid fa-id-badge"></i>
+                    <div>
+                        <div class="info-label">Developer / Trader Name</div>
+                        <div class="info-value">Kuyu Labs</div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-store"></i>
+                    <div>
+                        <div class="info-label">Trader Status</div>
+                        <div class="info-value">Trader (Google Play Developer Account)</div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <div class="info-label">Developer Email</div>
+                        <div class="info-value"><a href="mailto:kuyu.labs.contact@gmail.com">kuyu.labs.contact@gmail.com</a></div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <div class="info-label">Developer Phone</div>
+                        <div class="info-value"><a href="tel:+919999082755">+919999082755</a></div>
+                    </div>
+                </div>
+                <div class="info-item full-width">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <div class="info-label">Business Address</div>
+                        <div class="info-value">B-74, Dabua Colony<br>Faridabad - 121001<br>India (IN)</div>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <!-- Contact Box -->
@@ -580,7 +685,7 @@
         <!-- Footer -->
         <footer>
             <p>© 2026 Kuyu Labs. All rights reserved.</p>
-            <p style="margin-top: 6px;">Sudoku Classic Number Puzzles for Android.</p>
+            <p style="margin-top: 6px;">Sudoku for Android.</p>
         </footer>
     </div>
 
@@ -588,9 +693,9 @@
     <script>
         const themeToggleBtn = document.getElementById('themeToggle');
         const themeIcon = document.getElementById('themeIcon');
-        
+
         // Detect system preference or saved preference
-        const currentTheme = localStorage.getItem('theme') || 
+        const currentTheme = localStorage.getItem('theme') ||
             (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
 
         if (currentTheme === 'light') {
